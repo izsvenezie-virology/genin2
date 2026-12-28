@@ -33,9 +33,9 @@ Genin2 can also distinguish the four sublineages of `EA-2024-DI`: `DI`, `DI.1`, 
 ## Cite Genin2
 
 We are currently writing the paper.
-Until the publication please cite the GitHub repository:
+Until the publication please cite the pre-print:
 
-[https://github.com/izsvenezie-virology/genin2](https://github.com/izsvenezie-virology/genin2)
+[https://doi.org/10.64898/2026.12.23.775754](https://doi.org/10.64898/2026.12.23.775754)
 
 ## License
 
